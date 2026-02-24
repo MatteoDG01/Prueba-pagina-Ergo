@@ -64,12 +64,12 @@ function fixRootRelativePaths(container) {
 
 // Detectar el directorio raíz automáticamente
 const scriptPath = document.currentScript?.src || '';
-const baseUrl = scriptPath ? scriptPath.substring(0, scriptPath.lastIndexOf('/')) + '/../' : './';
+const baseUrl = '/Prueba-pagina-Ergo/';
 
 // CRITICAL PATH: Cargar header y whatsapp inmediatamente
 Promise.all([
-  loadComponent("header", baseUrl + "components/header.html", "./components/header.html"),
-  loadComponent("whatsapp-container", baseUrl + "components/whatsapp-logo.html", "./components/whatsapp-logo.html")
+  loadComponent("header", baseUrl + "components/header.html", "components/header.html"),
+  loadComponent("whatsapp-container", baseUrl + "components/whatsapp-logo.html", "components/whatsapp-logo.html")
 ]).then(results => {
   results.forEach(result => {
     if (result.success) {
@@ -81,14 +81,14 @@ Promise.all([
 // NON-CRITICAL: Cargar footer y contacto cuando el navegador esté libre (requestIdleCallback)
 if ('requestIdleCallback' in window) {
   requestIdleCallback(() => {
-    loadComponent("footer", baseUrl + "components/footer.html", "./components/footer.html");
-    loadComponent("contacto", baseUrl + "components/contacto.html", "./components/contacto.html");
+    loadComponent("footer", baseUrl + "components/footer.html", "components/footer.html");
+    loadComponent("contacto", baseUrl + "components/contacto.html", "components/contacto.html");
   }, { timeout: 2000 });
 } else {
   // Fallback para navegadores que no soportan requestIdleCallback
   setTimeout(() => {
-    loadComponent("footer", baseUrl + "components/footer.html", "./components/footer.html");
-    loadComponent("contacto", baseUrl + "components/contacto.html", "./components/contacto.html");
+    loadComponent("footer", baseUrl + "components/footer.html", "components/footer.html");
+    loadComponent("contacto", baseUrl + "components/contacto.html", "components/contacto.html");
   }, 1500);
 }
 
