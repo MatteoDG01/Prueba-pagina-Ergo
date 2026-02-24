@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones en Procesos | ERGOSISTEM</title>
+    <meta name="description" content="Explora nuestras 6 soluciones de manipulación ergonómica para diferentes procesos industriales.">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        body {
+            background: #f8f9fa;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .aplicaciones-index-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #001c2e;
+            text-align: center;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitulo {
+            font-size: 1.2rem;
+            text-align: center;
+            color: #666;
+            margin-bottom: 60px;
+        }
+        
+        .aplicaciones-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .aplicacion-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid;
+        }
+        
+        .aplicacion-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+        }
+        
+        .aplicacion-card-azul { border-top-color: #2563eb; }
+        .aplicacion-card-naranja { border-top-color: #f97316; }
+        .aplicacion-card-verde { border-top-color: #059669; }
+        .aplicacion-card-cyan { border-top-color: #0891b2; }
+        .aplicacion-card-purpura { border-top-color: #a855f7; }
+        .aplicacion-card-rojo { border-top-color: #dc2626; }
+        
+        .aplicacion-card h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #001c2e;
+            padding: 24px;
+            margin: 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .aplicacion-card-content {
+            padding: 24px;
+        }
+        
+        .aplicacion-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #666;
+            margin: 0 0 20px 0;
+        }
+        
+        .aplicacion-link {
+            display: inline-block;
+            background: #001c2e;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .aplicacion-link:hover {
+            background: #d4af37;
+            color: #001c2e;
+            transform: translateX(4px);
+        }
+        
+        .color-badge {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        
+        @media (max-width: 768px) {
+            .aplicaciones-index-container {
+                padding: 40px 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .aplicaciones-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+    </style>
+    <script src="../js/global.js" defer></script>
+</head>
+<body>
+    <div id="header"></div>
+    
+    <main class="aplicaciones-index-container">
+        <h1>Aplicaciones en Procesos</h1>
+        <p class="subtitulo">6 soluciones especializadas para maximizar productividad y seguridad</p>
+        
+        <div class="aplicaciones-grid">
+            <!-- Paletizado -->
+            <div class="aplicacion-card aplicacion-card-azul">
+                <h3><span class="color-badge" style="background: #2563eb;"></span>Paletizado Ergonómico</h3>
+                <div class="aplicacion-card-content">
+                    <p>Soluciones seguras y eficientes para paletización de cargas. Reduce lesiones, incrementa productividad 40-60% y asegura consistencia perfecta en cada operación.</p>
+                    <a href="paletizado/paletizado.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+            
+            <!-- Despaletizado -->
+            <div class="aplicacion-card aplicacion-card-naranja">
+                <h3><span class="color-badge" style="background: #f97316;"></span>Despaletizado Rápido</h3>
+                <div class="aplicacion-card-content">
+                    <p>Descarga de palets 3x más rápida. Triplicar capacidad, reducir fatiga del personal y minimizar daños en mercancía. Ideal para centros de distribución.</p>
+                    <a href="despaletizado/despaletizado.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+            
+            <!-- Final de Línea -->
+            <div class="aplicacion-card aplicacion-card-verde">
+                <h3><span class="color-badge" style="background: #059669;"></span>Final de Línea Automatizado</h3>
+                <div class="aplicacion-card-content">
+                    <p>Empaque rápido y consistente. Triplicar velocidad de empaque, reducir defectos 95% y mejorar satisfacción del personal en este cuello de botella logístico.</p>
+                    <a href="final-linea/final-linea.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+            
+            <!-- Alimentación Líquidos -->
+            <div class="aplicacion-card aplicacion-card-cyan">
+                <h3><span class="color-badge" style="background: #0891b2;"></span>Alimentación Líquidos</h3>
+                <div class="aplicacion-card-content">
+                    <p>Manipulación segura de insumos líquidos y químicos. Cero derrames, cero exposición química, máxima protección del equipo con trazabilidad integrada.</p>
+                    <a href="alimentacion-liquidos/alimentacion-liquidos.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+            
+            <!-- Alimentación Polvo -->
+            <div class="aplicacion-card aplicacion-card-purpura">
+                <h3><span class="color-badge" style="background: #a855f7;"></span>Alimentación Polvo</h3>
+                <div class="aplicacion-card-content">
+                    <p>Sistema hermético certificado ATEX para polvos industriales. Cero exposición inhalatoria, protección contra explosiones y cumplimiento normativo 100%.</p>
+                    <a href="alimentacion-polvo/alimentacion-polvo.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+            
+            <!-- Seguridad e Inocuidad -->
+            <div class="aplicacion-card aplicacion-card-rojo">
+                <h3><span class="color-badge" style="background: #dc2626;"></span>Seguridad e Inocuidad</h3>
+                <div class="aplicacion-card-content">
+                    <p>Sistemas certificados para industrias reguladas. Cero contaminación, trazabilidad 100%, cumplimiento FDA/ISO integrado y auditoría simplificada.</p>
+                    <a href="seguridad-inocuidad/seguridad-inocuidad.html" class="aplicacion-link">Ver Detalle →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script>
+        // Cargar header y footer
+        async function loadComponents() {
+            try {
+                const headerResponse = await fetch('../components/header.html');
+                const headerHTML = await headerResponse.text();
+                document.getElementById('header').innerHTML = headerHTML;
+                
+                const footerResponse = await fetch('../components/footer.html');
+                const footerHTML = await footerResponse.text();
+                document.getElementById('footer').innerHTML = footerHTML;
+            } catch (e) {
+                console.error('Error loading components:', e);
+            }
+        }
+        
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', loadComponents);
+        } else {
+            loadComponents();
+        }
+    </script>
+</body>
+</html>

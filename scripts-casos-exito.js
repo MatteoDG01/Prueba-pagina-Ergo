@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelectorAll('.casos-exito-manipuladores-item'),t=new IntersectionObserver(o=>{o.forEach(o=>{o.isIntersecting&&o.target.classList.add('visible')})},{threshold:.2});e.forEach(e=>t.observe(e))});

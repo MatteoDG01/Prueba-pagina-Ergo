@@ -1,0 +1,311 @@
+/* ============================================
+   CLUSTER TOPIC PAGES - CRITICAL CSS ONLY
+   Above-the-fold: Hero Section & Buttons
+   ============================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.theme-piflow {
+    background-color: #f9f7f4;
+}
+
+/* ============================================
+   HERO SECTION - CRITICAL STYLES
+   ============================================ */
+
+.blog-hero {
+    padding: 80px 40px;
+    background: #f9f7f4;
+    color: #001f3f;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.blog-hero__wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.blog-hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.blog-hero__title {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0;
+    color: #001f3f;
+}
+
+.hero-registered {
+    font-size: 0.5em;
+    vertical-align: super;
+    margin-left: 4px;
+}
+
+.blog-hero__subtitle {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0;
+    color: #001f3f;
+}
+
+.blog-hero__description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 0;
+    color: #444;
+}
+
+.blog-hero__cta {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.blog-hero__image {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 31, 63, 0.1);
+}
+
+.blog-hero__img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+}
+
+.blog-hero__image-text {
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.share-email {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.share-email:hover {
+    color: #001f3f;
+}
+
+.share-email strong {
+    font-weight: 700;
+}
+
+/* ============================================
+   BUTTONS - CRITICAL
+   ============================================ */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 36px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #001f3f 0%, #003d66 100%);
+    color: white;
+    border-color: transparent;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #002e52 0%, #004d80 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 31, 63, 0.25);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: white;
+    color: #001f3f;
+    border-color: #001f3f;
+    border-width: 2px;
+}
+
+.btn-secondary:hover {
+    background: #001f3f;
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 31, 63, 0.25);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   BACK BUTTON - CRITICAL
+   ============================================ */
+
+.back-button-container {
+    position: fixed;
+    bottom: 100px;
+    left: 20px;
+    z-index: 999;
+}
+
+.back-button {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #001f3f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(26, 200, 77, 0.3);
+    transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0.6;
+}
+
+.back-button:hover {
+    opacity: 1;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(26, 200, 77, 0.5);
+}
+
+.back-button:active {
+    transform: scale(0.95);
+}
+
+.back-button svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2.5;
+}
+
+/* ============================================
+   RESPONSIVE - CRITICAL ONLY
+   ============================================ */
+
+@media (max-width: 1024px) {
+    .blog-hero__wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .blog-hero__title {
+        font-size: 42px;
+    }
+
+    .blog-hero__subtitle {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    .blog-hero {
+        padding: 60px 20px;
+    }
+
+    .blog-hero__wrapper {
+        gap: 30px;
+    }
+
+    .blog-hero__title {
+        font-size: 32px;
+    }
+
+    .blog-hero__subtitle {
+        font-size: 18px;
+    }
+
+    .blog-hero__description {
+        font-size: 16px;
+    }
+
+    .blog-hero__cta {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .back-button-container {
+        bottom: 90px;
+        left: 15px;
+    }
+
+    .back-button {
+        width: 50px;
+        height: 50px;
+        opacity: 0.8;
+    }
+
+    .back-button svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-hero {
+        padding: 40px 16px;
+    }
+
+    .blog-hero__title {
+        font-size: 24px;
+    }
+
+    .blog-hero__subtitle {
+        font-size: 16px;
+    }
+
+    .blog-hero__description {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 12px 16px;
+        font-size: 13px;
+        box-sizing: border-box;
+    }
+
+    .back-button-container {
+        bottom: 80px;
+        left: 12px;
+    }
+
+    .back-button {
+        width: 48px;
+        height: 48px;
+        opacity: 0.85;
+    }
+
+    .back-button svg {
+        width: 22px;
+        height: 22px;
+    }
+}

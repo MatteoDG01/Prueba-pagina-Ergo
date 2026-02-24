@@ -1,0 +1,17 @@
+# --- Acceso general ---
+User-agent: *
+Allow: /
+Disallow: /components/
+Disallow: /scripts/
+Disallow: /styles/
+
+# --- Permitir explícitamente a ChatGPT (Search) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+# --- Permitir al agente de recuperación en tiempo real de ChatGPT ---
+User-agent: ChatGPT-User
+Allow: /
+
+# --- Sitemap principal ---
+Sitemap: https://www.ergosistem.com/sitemap.xml

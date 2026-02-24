@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector("#clientes"),t=document.querySelectorAll("#clientes .cliente");if(e&&t.length>0){const n=new IntersectionObserver(o=>{o.forEach(o=>{o.isIntersecting&&(t.forEach((e,o)=>{setTimeout(()=>{e.classList.add("visible")},100*o)}),n.unobserve(e))})},{threshold:.1});n.observe(e)}});

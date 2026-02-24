@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- 🏠 HOME - PÁGINA PRINCIPAL                             -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.ergosistem.com/</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- 🛠️ SOLUCIONES PRINCIPALES                            -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.ergosistem.com/manipuladores-ergonomicos.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/catalogo/catalogo.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/carretillas/carretillas-electricas.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/piFLOW/piFLOW.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/premium/premium.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- 🏭 INDUSTRIAS / SOLUCIONES ESPECIALIZADAS              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/piflowf/piflowf.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/piflowfc/piflowfc.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/piflowi/piflowi.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/piflowpsmart/piflowpsmart.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- 📚 BLOG / DESAFÍOS TÉCNICOS                           -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-control/control.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-emisiones/emisiones.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-impacto/impacto.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-mantenimiento/mantenimiento.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-perdida/perdida.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ergosistem.com/cluster-topics/desafios-segregacion/segregacion.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

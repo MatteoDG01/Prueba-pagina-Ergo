@@ -1,0 +1,115 @@
+/* Media queries responsivas para sección de Productos */
+
+@media (max-width: 1024px) {
+  .productos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 0 15px;
+  }
+
+  .producto-imagen {
+    height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .producto-contenido {
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .producto-contenido h3 {
+    font-size: 26px;
+    margin-bottom: 14px;
+    width: 100%;
+  }
+
+  .producto-contenido > p {
+    font-size: 15px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .productos-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 0 15px;
+  }
+
+  .producto-imagen {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .producto-contenido {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .producto-contenido h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    width: 100%;
+  }
+
+  .producto-contenido > p {
+    font-size: 15px;
+    width: 100%;
+  }
+
+  .producto-item:hover {
+    transform: translateY(-6px);
+  }
+}
+
+@media (max-width: 480px) {
+  .productos-manipuladores-seccion {
+    padding: 50px 20px;
+  }
+
+  .productos-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 0 10px;
+  }
+
+  .producto-imagen {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .producto-contenido {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .producto-contenido h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    width: 100%;
+  }
+
+  .producto-contenido > p {
+    font-size: 14px;
+    line-height: 1.6;
+    width: 100%;
+  }
+
+  .producto-item {
+    box-shadow: 0 5px 20px rgba(0, 33, 71, 0.05);
+  }
+
+  .producto-item:hover {
+    box-shadow: 0 15px 40px rgba(0, 33, 71, 0.1);
+    transform: translateY(-4px);
+  }
+}

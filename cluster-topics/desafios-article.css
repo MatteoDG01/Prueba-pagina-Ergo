@@ -1,0 +1,314 @@
+/* ============================================
+   DESAFÍOS - ARTÍCULOS
+   Estilos compartidos para todos los artículos
+   de desafíos en formato periódico minimalista
+   ============================================ */
+
+/* Formular Font */
+@font-face {
+    font-family: 'Formular';
+    src: url('../fonts/Formular-Regular.woff2') format('woff2'),
+         url('../fonts/Formular-Regular.woff') format('woff');
+    font-weight: 400;
+    font-display: swap;
+    unicode-range: U+0020-U+007E, U+00A0-U+00FF;
+}
+
+@font-face {
+    font-family: 'Formular';
+    src: url('../fonts/Formular-Medium.woff2') format('woff2'),
+         url('../fonts/Formular-Medium.woff') format('woff');
+    font-weight: 500;
+    font-display: swap;
+    unicode-range: U+0020-U+007E, U+00A0-U+00FF;
+}
+
+@font-face {
+    font-family: 'Formular';
+    src: url('../fonts/Formular-Bold.woff2') format('woff2'),
+         url('../fonts/Formular-Bold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+    unicode-range: U+0020-U+007E, U+00A0-U+00FF;
+}
+
+@font-face {
+    font-family: 'Formular';
+    src: url('../fonts/Formular-ExtraBold.woff2') format('woff2'),
+         url('../fonts/Formular-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-display: swap;
+    unicode-range: U+0020-U+007E, U+00A0-U+00FF;
+}
+
+@font-face {
+    font-family: 'Formular';
+    src: url('../fonts/Formular-Black.woff2') format('woff2'),
+         url('../fonts/Formular-Black.woff') format('woff');
+    font-weight: 900;
+    font-display: swap;
+    unicode-range: U+0020-U+007E, U+00A0-U+00FF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #f5f5f5;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                url('../imagenes/piflow/piFLOW-intro-background-2.avif') center/cover fixed;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   ARTÍCULO PRINCIPAL
+   ============================================ */
+
+article {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 60px 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+    position: relative;
+    z-index: 0;
+}
+
+/* BOTÓN DE VOLVER */
+.back-button {
+    display: inline-block;
+    margin: 0 0 40px 0;
+    padding: 14px 32px;
+    background: #7fb041;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    white-space: nowrap;
+    min-width: fit-content;
+}
+
+.back-button:hover {
+    background: #6a8a35;
+    transform: translateX(-4px);
+}
+
+.back-button::before {
+    content: '← ';
+}
+
+/* HEADER DEL ARTÍCULO */
+.article-header {
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #7fb041;
+}
+
+.article-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+    color: #001f3f;
+}
+
+.article-subtitle {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #7fb041;
+    margin: 0;
+}
+
+/* IMAGEN HERO */
+.article-hero-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 40px 0 40px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* CONTENIDO DEL ARTÍCULO */
+.article-content {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.article-content p {
+    margin: 0 0 24px 0;
+}
+
+.article-content p:first-child {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.article-content strong {
+    font-weight: 700;
+    color: #001f3f;
+}
+
+/* LISTAS */
+.article-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+}
+
+.article-content li {
+    padding-left: 28px;
+    margin: 16px 0;
+    position: relative;
+    color: #444;
+    line-height: 1.7;
+}
+
+.article-content li:before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: #7fb041;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+.article-section {
+    margin: 50px 0;
+}
+
+.article-section:first-of-type > p:first-child {
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #7fb041;
+}
+
+.article-section h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #001f3f;
+    margin: 40px 0 24px 0;
+    line-height: 1.2;
+}
+
+.article-section h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #001f3f;
+    margin: 30px 0 16px 0;
+}
+
+/* FOOTER DEL ARTÍCULO */
+.article-footer {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 2px solid #7fb041;
+}
+
+
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+    article {
+        padding: 40px 24px;
+    }
+
+
+
+    .article-title {
+        font-size: 2.2rem;
+    }
+
+    .article-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .article-content {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .article-content p:first-child {
+        font-size: 1.05rem;
+    }
+
+    .article-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .article-section h3 {
+        font-size: 1.1rem;
+    }
+
+    .article-content li {
+        margin: 12px 0;
+    }
+
+    /* Fix menú overflow */
+    nav ul {
+        right: auto !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: calc(100vw - 40px) !important;
+        max-width: 200px !important;
+    }
+
+    nav ul.menu-abierto {
+        right: auto !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    article {
+        padding: 30px 16px;
+    }
+
+
+
+    .article-title {
+        font-size: 1.8rem;
+    }
+
+    .article-subtitle {
+        font-size: 1rem;
+    }
+
+    .article-content {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .article-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .article-section h3 {
+        font-size: 0.95rem;
+    }
+}

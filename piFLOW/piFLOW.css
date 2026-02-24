@@ -1,0 +1,1776 @@
+/* Primary colors */
+:root {
+    --primary-blue: #001f3f;
+    --secondary-gold: #6BA93A;
+    --dark-bg: #0f1f2f;
+}
+
+/* ===== FOCUS VISIBLE Y ACCESIBILIDAD ===== */
+
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible {
+    outline: 3px solid var(--secondary-gold);
+    outline-offset: 2px;
+}
+
+button {
+    min-width: 44px;
+    min-height: 44px;
+}
+
+/* Screen reader only text */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* ===== HERO SECTION PIFLOW ===== */
+
+.piflow-content {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-piflow {
+    height: 100vh;
+    width: 100%;
+    background: #001f3f;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-layout {
+    display: flex;
+    align-items: stretch;
+    height: 100vh;
+    width: 100%;
+    gap: 0;
+}
+
+/* LEFT: Content Side */
+.hero-piflow .hero-content {
+    flex: 0 0 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px;
+    box-sizing: border-box;
+}
+
+.hero-piflow .hero-title {
+    font-family: 'Warownia Bd', 'Inter', sans-serif;
+    font-size: 5rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin: 0 0 50px 0;
+    line-height: 1;
+    letter-spacing: -2px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    max-width: 650px;
+}
+
+.hero-pi {
+    color: #59AC26;
+}
+
+.hero-flow {
+    color: #f5f5f0;
+}
+
+.hero-registered {
+    color: #59AC26;
+    font-size: 0.6em;
+    vertical-align: super;
+    font-weight: bold;
+}
+
+.hero-piflow .hero-subtitle {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #59AC26;
+    margin: 0 0 30px 0;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.hero-piflow .hero-description {
+    font-size: 1.1rem;
+    color: #e8f0f5;
+    line-height: 1.8;
+    margin: 0 0 30px 0;
+    text-align: left;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    max-width: 550px;
+}
+
+/* Hero Buttons */
+.hero-piflow .hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-piflow .btn {
+    display: inline-block;
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.hero-piflow .btn-primary {
+    background: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.hero-piflow .btn-primary:hover {
+    background: #ffffff;
+    color: #001f3f;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5), 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.hero-piflow .btn-primary:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+    border-color: #ffffff;
+}
+
+.hero-piflow .btn-secondary {
+    background: transparent;
+    color: #59AC26;
+    border-color: #59AC26;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.hero-piflow .btn-secondary:hover {
+    background: #59AC26;
+    color: #0d0f12;
+    box-shadow: 0 0 20px rgba(89, 172, 38, 0.5), 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.hero-piflow .btn-secondary:focus-visible {
+    outline: 3px solid #59AC26;
+    outline-offset: 2px;
+    border-color: #59AC26;
+}
+
+/* RIGHT: Media/Slider Side (Full-Bleed Block) */
+.hero-piflow .hero-media {
+    flex: 0 0 50%;
+    padding: 0;
+    margin: 0;
+    display: block;
+    background: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.hero-piflow .hero-slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.hero-piflow .hero-slider .carousel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.8s ease-in-out;
+    aspect-ratio: 16 / 9;
+    contain: layout style paint;
+}
+
+/* Carousel Dots Overlay */
+.hero-piflow .carousel-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.hero-piflow .dot {
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.35);
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-piflow .dot.active {
+    background: #6BA93A;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 12px rgba(107, 169, 58, 0.9), inset 0 0 0 2px rgba(255, 255, 255, 0.3);
+    transform: scale(1.25);
+}
+
+.hero-piflow .dot:hover {
+    background: rgba(255, 255, 255, 0.75);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    transform: scale(1.15);
+}
+
+/* Carousel Navigation Buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 31, 63, 0.7);
+    border: 2px solid transparent;
+    color: #fff;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 15;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    padding: 0;
+}
+
+.carousel-btn:hover {
+    background: #6BA93A;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 15px rgba(107, 169, 58, 0.8);
+    transform: translateY(-50%) scale(1.15);
+}
+
+.carousel-btn:focus-visible {
+    outline: 3px solid #6BA93A;
+    outline-offset: 2px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.carousel-btn-prev {
+    left: 20px;
+}
+
+.carousel-btn-next {
+    right: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 1024px) {
+    .hero-piflow .hero-content {
+        width: 50%;
+        padding: 50px;
+    }
+
+    .hero-piflow .hero-title {
+        font-size: 4rem;
+    }
+
+    .hero-piflow .hero-subtitle {
+        font-size: 1.7rem;
+    }
+
+    .hero-piflow .hero-description {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-piflow {
+        min-height: auto;
+        padding: 0;
+    }
+
+    .hero-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .hero-piflow .hero-content {
+        width: 100%;
+        padding: 40px;
+        min-height: auto;
+    }
+
+    .hero-piflow .hero-media {
+        width: 100%;
+        min-height: 400px;
+    }
+
+    .hero-piflow .hero-title {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+    }
+
+    .hero-piflow .hero-subtitle {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .hero-piflow .hero-description {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-piflow {
+        min-height: auto;
+        padding: 0;
+    }
+
+    .hero-piflow .hero-content {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .hero-piflow .hero-media {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .hero-piflow .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+        letter-spacing: 0.05em;
+    }
+
+    .hero-piflow .hero-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 25px;
+    }
+
+    .hero-piflow .hero-description {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .hero-piflow .carousel-dots {
+        bottom: 15px;
+        gap: 8px;
+    }
+
+    .hero-piflow .dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .hero-piflow .dot.active {
+        width: 12px;
+        height: 12px;
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.4rem;
+    }
+
+    .carousel-btn-prev {
+        left: 10px;
+    }
+
+    .carousel-btn-next {
+        right: 10px;
+    }
+}
+
+/* ===== VACUUM FLOW LINES DIVIDER ===== */
+
+.divider-flow {
+    position: relative;
+    height: 0;
+    width: 100%;
+    background: transparent;
+    overflow: hidden;
+}
+
+.divider-flow__sticky {
+    position: sticky;
+    top: 0;
+    height: 0;
+    width: 100%;
+    background: transparent;
+    overflow: hidden;
+    
+    /* Sparse zigzag air flow lines pattern */
+    background-image:
+        /* Primary diagonal zigzag lines (blue) */
+        repeating-linear-gradient(
+            45deg,
+            rgba(0, 31, 63, 0.5) 0px,
+            rgba(0, 31, 63, 0.5) 1px,
+            transparent 1px,
+            transparent 25px
+        ),
+        /* Secondary diagonal zigzag (opposite angle) */
+        repeating-linear-gradient(
+            -45deg,
+            rgba(212, 175, 55, 0.4) 0px,
+            rgba(212, 175, 55, 0.4) 1px,
+            transparent 1px,
+            transparent 30px
+        ),
+        /* Tertiary vertical accent lines (subtle) */
+        repeating-linear-gradient(
+            90deg,
+            rgba(0, 63, 127, 0.3) 0px,
+            rgba(0, 63, 127, 0.3) 0.5px,
+            transparent 0.5px,
+            transparent 35px
+        );
+    
+    background-size:
+        50px 50px,
+        60px 60px,
+        80px 80px;
+    
+    background-position:
+        0 0,
+        30px 30px,
+        20px 20px;
+    
+    background-repeat:
+        repeat,
+        repeat,
+        repeat;
+    
+    background-attachment: fixed;
+}
+
+/* ===== PILLAR PAGE SECTIONS ===== */
+
+.pillar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pillar-block {
+    width: 100%;
+    padding: 80px 20px;
+    box-sizing: border-box;
+    background: #001f3f;
+    color: #fff;
+}
+
+.pillar-block__title {
+    font-family: 'Warownia Bd', 'Inter', sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    color: #7fb041;
+    margin: 0 0 50px 0;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    word-spacing: 0.15em;
+}
+
+/* 1. INTRO EDITORIAL BLOCK */
+.pillar-intro {
+    background: url('../imagenes/piflow/piFLOW-intro-background.avif') center/cover no-repeat,
+                rgba(255, 255, 255, 0.85);
+    background-attachment: fixed;
+    width: 100%;
+}
+
+.pillar-intro__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 650px;
+    gap: 100px;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.pillar-intro__content {
+    max-width: 100%;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.pillar-intro__title {
+    font-family: 'Warownia Bd', 'Inter', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #222;
+    margin: 0 0 40px 0;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    word-spacing: 0.08em;
+}
+
+.pillar-intro__text {
+    font-size: 1.2rem;
+    color: #333;
+    line-height: 1.8;
+    margin: 0 0 24px 0;
+    font-weight: 400;
+}
+
+.pillar-intro__video {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+
+.pillar-intro__text {
+    font-size: 1.2rem;
+    color: #000;
+    line-height: 1.8;
+    margin: 0 0 24px 0;
+    font-weight: 400;
+}
+
+/* 2. PAIN POINTS GRID */
+.pain-points-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.pain-point-card {
+    padding: 30px;
+    background: #2a3a4a;
+    border-radius: 8px;
+    border-left: 4px solid #7fb041;
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.pain-point-card:hover {
+    background: #3a4a5a;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+    border-left-color: #f5f3f0;
+}
+
+.pain-point-card__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 31, 63, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 8px;
+}
+
+.pain-point-card:hover .pain-point-card__overlay {
+    opacity: 1;
+}
+
+.pain-point-card__cta {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    border: 2px solid #7fb041;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.pain-point-card:hover .pain-point-card__cta {
+    background: #7fb041;
+    color: #001f3f;
+}
+
+.pain-point-card__icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.pain-point-card__title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 12px 0;
+}
+
+.pain-point-card__text {
+    font-size: 0.95rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ===== PAIN POINTS SLIDER FOR MOBILE ===== */
+
+.pain-points-slider {
+    display: none;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #0f1f2f;
+    border-radius: 0;
+    margin-top: 30px;
+}
+
+.pain-points-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 600%;
+    overflow: visible;
+    flex-wrap: nowrap;
+}
+
+.pain-points-slide {
+    flex: 0 0 16.66%;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    width: 16.66%;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.pain-points-slide .pain-point-card--mobile {
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.pain-point-card--mobile {
+    border-left: 4px solid #001f3f;
+}
+
+.pain-point-card__cta-static {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 15px;
+    border: 2px solid #001f3f;
+    border-radius: 4px;
+    text-align: center;
+    margin-top: auto;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.pain-point-card__cta-static:hover {
+    background: #7fb041;
+    color: #001f3f;
+}
+
+/* Slider controls */
+.pain-points-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 35px 20px 20px;
+    background: #0f1f2f;
+    margin-top: 20px;
+}
+
+.pain-points-btn {
+    background: #001f3f;
+    border: none;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.pain-points-btn:hover {
+    background: #7fb041;
+    color: #001f3f;
+    transform: scale(1.1);
+}
+
+.pain-points-dots {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.pain-points-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pain-points-dot.active {
+    background: #7fb041;
+    width: 30px;
+    border-radius: 5px;
+}
+
+.pain-points-dot:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* 3. SYSTEM DEFINITION */
+.pillar-definition {
+    background: #f5f3f0 !important;
+    color: #222 !important;
+}
+
+.pillar-definition .pillar-block__title {
+    color: #7fb041 !important;
+}
+
+.pillar-definition__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.pillar-definition__content {
+    display: flex;
+    flex-direction: column;
+}
+
+.pillar-definition__content .hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.pillar-definition__content .btn {
+    display: inline-block;
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.pillar-definition__content .btn-primary {
+    background: transparent;
+    color: #001f3f;
+    border-color: #001f3f;
+}
+
+.pillar-definition__content .btn-primary:hover {
+    background: #001f3f;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0, 31, 63, 0.4);
+}
+
+.pillar-definition__text {
+    font-size: 1.3rem;
+    color: #333;
+    line-height: 1.8;
+    margin: 0 0 30px 0;
+}
+
+.pillar-definition__features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pillar-definition__features li {
+    font-size: 1.15rem;
+    color: #444;
+    padding: 10px 0 10px 30px;
+    position: relative;
+}
+
+.pillar-definition__features li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #7fb041;
+    font-weight: bold;
+}
+
+.pillar-definition__image {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #1a1a1a;
+}
+
+.pillar-definition__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 4. HOW IT WORKS */
+.how-it-works-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.how-it-works-step {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin: 80px 0;
+}
+
+.how-it-works-step--image-left {
+    grid-template-columns: 1fr 1fr;
+}
+
+.how-it-works-step--image-right {
+    grid-template-columns: 1fr 1fr;
+}
+
+.how-it-works-step--image-right .step-card {
+    order: -1;
+}
+
+.how-it-works-step__image {
+    width: 100%;
+    height: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #0f1f2f;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.how-it-works-step__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.step-card {
+    padding: 30px;
+    background: #2a3a4a;
+    border-radius: 8px;
+    border: 2px solid #7fb041;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+}
+
+.step-card__number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #555;
+    margin: 0 0 15px 0;
+}
+
+.step-card__title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 12px 0;
+}
+
+.step-card__text {
+    font-size: 0.95rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 5. BENEFITS GRID */
+
+.pillar-benefits {
+    background: #f5f3f0 !important;
+    color: #222 !important;
+}
+
+.pillar-benefits .pillar-block__title {
+    color: #7fb041 !important;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+    overflow: hidden;
+}
+
+.benefit-card {
+    padding: 35px;
+    background: #e8dfd6;
+    border-radius: 8px;
+    border: 2px solid #d9cfc4;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    min-width: 0;
+}
+
+.benefit-card--large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.benefit-card__image {
+    width: 100%;
+    height: 180px;
+    margin: -35px -35px 20px -35px;
+    border-radius: 8px 8px 0 0;
+    overflow: hidden;
+    background: #d9cfc4;
+    aspect-ratio: 16 / 9;
+}
+
+.benefit-card--large .benefit-card__image {
+    height: 300px;
+}
+
+.benefit-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.benefit-card:hover {
+    background: #f0e8df;
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
+    border-color: #7fb041;
+}
+
+.benefit-card__title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #001f3f;
+    margin: 0 0 15px 0;
+    transition: color 0.3s ease;
+}
+
+.benefit-card__text {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.benefit-card:hover .benefit-card__text {
+    color: #333;
+}
+
+/* 6. INDUSTRIES GRID */
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.industry-card {
+    padding: 30px;
+    background: #2a3a4a;
+    border: 2px solid #3a4a5a;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.industry-card:hover {
+    border-color: #7fb041;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+    background: #1a2a3a;
+}
+
+.industry-card__title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 12px 0;
+}
+
+.industry-card__text {
+    font-size: 0.95rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 7. PRODUCT CONFIGURATIONS */
+.configurations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.config-card {
+    padding: 40px 30px;
+    background: #2a3a4a;
+    border: 2px solid #3a4a5a;
+    border-radius: 8px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.config-card:hover {
+    border-color: #7fb041;
+    background: #1a2a3a;
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.25);
+}
+
+.config-card__title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #fff;
+    margin: 0 0 15px 0;
+}
+
+.config-card__text {
+    font-size: 0.95rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+}
+
+.config-card__features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.config-card__features li {
+    font-size: 0.9rem;
+    color: #ddd;
+    padding: 8px 0 8px 25px;
+    position: relative;
+}
+
+.config-card__features li:before {
+    content: "•";
+    position: absolute;
+    left: 10px;
+    color: #7fb041;
+    font-weight: bold;
+}
+
+/* 8. CLOSING TECHNICAL CTA */
+.pillar-cta {
+    background: linear-gradient(135deg, #001f3f 0%, #001f3f 100%);
+    color: #fff;
+}
+
+.pillar-cta__container {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.pillar-cta__title {
+    font-family: 'Warownia Bd', 'Inter', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #fff;
+    margin: 0 0 25px 0;
+    line-height: 1.2;
+}
+
+.pillar-cta__text {
+    font-size: 1.1rem;
+    color: #e8f0f5;
+    line-height: 1.8;
+    margin: 0 0 40px 0;
+}
+
+.pillar-cta__buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .pillar-container {
+        padding: 0 30px;
+    }
+
+    .pillar-block {
+        padding: 100px 20px;
+    }
+
+    .pillar-block__title {
+        font-size: 2rem;
+    }
+
+    .pillar-intro__wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 20px;
+    }
+
+    .pillar-intro__title {
+        font-size: 2.5rem;
+    }
+
+    .pillar-intro__video {
+        width: 100%;
+        height: auto;
+    }
+
+    .pillar-definition__container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .how-it-works-step {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 50px 0;
+    }
+
+    .how-it-works-step__image {
+        height: 250px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefit-card--large {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .benefit-card__image {
+        height: 150px;
+    }
+
+    .benefit-card--large .benefit-card__image {
+        height: 150px;
+    }
+
+    .pillar-intro__title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .pillar-container {
+        padding: 0 20px;
+    }
+
+    .pillar-block {
+        padding: 40px 15px;
+    }
+
+    .pillar-block__title {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+    }
+
+    .pillar-intro__wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .pillar-intro__title {
+        font-size: 1.8rem;
+    }
+
+    .pillar-intro__text {
+        font-size: 1rem;
+    }
+
+    .pillar-intro__video {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .pillar-intro__wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .pain-points-grid,
+    .how-it-works-steps,
+    .benefits-grid,
+    .industries-grid,
+    .configurations-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Show pain-points slider on mobile */
+    .pain-points-grid {
+        display: none;
+    }
+
+    .pain-points-slider {
+        display: block;
+    }
+
+    .pain-points-slide {
+        padding: 25px 15px;
+    }
+
+    .pain-points-slide .pain-point-card--mobile {
+        padding: 25px;
+    }
+
+    .pain-point-card__icon {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+    }
+
+    .pain-point-card__title {
+        font-size: 1.35rem;
+        margin-bottom: 12px;
+    }
+
+    .pain-point-card__text {
+        font-size: 0.95rem;
+        margin-bottom: 15px;
+    }
+
+    .pain-point-card__cta-static {
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+
+    .pillar-intro__title {
+        font-size: 2.5rem;
+    }
+
+    .pillar-intro__text {
+        font-size: 1rem;
+    }
+
+    .pillar-cta__title {
+        font-size: 2rem;
+    }
+
+    .pillar-cta__buttons {
+        flex-direction: column;
+    }
+
+    .pillar-cta__buttons .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .pillar-container {
+        padding: 0 15px;
+    }
+
+    .pillar-block {
+        padding: 30px 10px;
+    }
+
+    .pillar-block__title {
+        font-size: 1.5rem;
+    }
+
+    .pillar-intro__title {
+        font-size: 1.6rem;
+    }
+
+    .pillar-cta__title {
+        font-size: 1.5rem;
+    }
+
+    .pillar-cta__buttons {
+        gap: 10px;
+    }
+}
+
+/* ===== PIFLOW THEME HEADER OVERRIDES ===== */
+
+/* Solid black background for header */
+/* Header styling for piflow theme */
+.theme-piflow header {
+    background-color: #001f3f;
+}
+
+/* Solid black background for #header div */
+.theme-piflow #header {
+    background: #001f3f;
+}
+
+/* White text for all header links in normal state */
+.theme-piflow #header a {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* PIAB green on hover */
+/* Additional specificity for nav links if they have specific classes */
+.theme-piflow #header nav a,
+.theme-piflow #header .nav-link,
+.theme-piflow #header .menu-item a {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+
+
+/* Logo link styling (if separate) */
+.theme-piflow #header .logo a {
+    color: #ffffff;
+}
+
+
+/* DECORATIVE DOTS SECTION */
+.catalogo-dots-section {
+    width: 100%;
+    height: 180px;
+    background: #0f1f2f;
+    position: relative;
+    overflow: hidden;
+    background-image: 
+        radial-gradient(circle, #001f3f 5px, transparent 5px),
+        radial-gradient(circle, #001f3f 4.2px, transparent 4.2px),
+        radial-gradient(circle, #001f3f 3.4px, transparent 3.4px),
+        radial-gradient(circle, #001f3f 2.6px, transparent 2.6px);
+    background-size: 
+        50px 45px,
+        50px 45px,
+        50px 45px,
+        50px 45px;
+    background-position: 
+        0 0,
+        0 45px,
+        0 90px,
+        0 135px;
+    background-repeat: repeat-x;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.catalogo-dots-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(26, 58, 92, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(26, 58, 92, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* Green gradient footer for piflow theme */
+.theme-piflow #footer {
+    background: linear-gradient(180deg, #0f1f2f 0%, #001f3f 50%, #001f3f 100%) !important;
+}
+
+/* ===== HOW IT WORKS SLIDER FOR MOBILE ===== */
+
+/* Slider container for mobile */
+.pillar-how-it-works__slider {
+    display: none;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #0f1f2f;
+    border-radius: 0;
+}
+
+.pillar-how-it-works__slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 400%;
+    overflow: visible;
+    flex-wrap: nowrap;
+}
+
+.pillar-how-it-works__slide {
+    flex: 0 0 25%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    width: 25%;
+}
+
+.pillar-how-it-works__slide .how-it-works-step {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 0;
+}
+
+.pillar-how-it-works__slide .how-it-works-step__image {
+    height: 250px;
+}
+
+/* Slider controls */
+.pillar-how-it-works__controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #000000;
+}
+
+.pillar-how-it-works__btn {
+    background: #001f3f;
+    border: none;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.pillar-how-it-works__btn:hover {
+    background: #7fb041;
+    color: #001f3f;
+    transform: scale(1.1);
+}
+
+.pillar-how-it-works__dots {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.pillar-how-it-works__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pillar-how-it-works__dot.active {
+    background: #7fb041;
+    width: 30px;
+    border-radius: 5px;
+}
+
+.pillar-how-it-works__dot:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Show slider on mobile */
+@media (max-width: 768px) {
+    .pillar-how-it-works {
+        padding: 40px 0;
+        border-top: 4px solid #001f3f;
+    }
+
+    .pillar-how-it-works .pillar-container {
+        padding: 0;
+    }
+
+    .pillar-how-it-works .pillar-block__title {
+        padding: 0 20px;
+        margin-bottom: 40px;
+        font-size: 2.2rem;
+    }
+
+    /* Hide desktop version */
+    .pillar-how-it-works > .pillar-container > .how-it-works-step {
+        display: none;
+    }
+
+    /* Show mobile slider */
+    .pillar-how-it-works__slider {
+        display: block;
+        margin-top: 0;
+    }
+
+    .pillar-how-it-works__slide {
+        padding: 20px 15px;
+    }
+
+    .pillar-how-it-works__slide .how-it-works-step {
+        margin: 0;
+        gap: 15px;
+    }
+
+    .pillar-how-it-works__slide .how-it-works-step--image-right .step-card {
+        order: unset;
+    }
+
+    .pillar-how-it-works__slide .step-card {
+        padding: 20px;
+    }
+
+    .pillar-how-it-works__slide .step-card__number {
+        font-size: 2.5rem;
+    }
+
+    .pillar-how-it-works__slide .step-card__title {
+        font-size: 1.1rem;
+    }
+
+    .pillar-how-it-works__slide .step-card__text {
+        font-size: 0.9rem;
+    }
+
+    .pillar-how-it-works__controls {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .pillar-how-it-works__btn {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .pillar-how-it-works__dots {
+        gap: 6px;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .pillar-how-it-works__dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .pillar-how-it-works__dot.active {
+        width: 24px;
+    }
+}
+
+/* ===== STOP MOTION ANIMATION ===== */
+
+.stopmotion-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.stopmotion-frame {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 0;
+}
+
+.stopmotion-frame:nth-child(1) {
+    animation: showFrame1 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(2) {
+    animation: showFrame2 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(3) {
+    animation: showFrame3 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(4) {
+    animation: showFrame4 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(5) {
+    animation: showFrame5 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(6) {
+    animation: showFrame6 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(7) {
+    animation: showFrame7 2.4s steps(1, end) infinite;
+}
+
+.stopmotion-frame:nth-child(8) {
+    animation: showFrame8 2.4s steps(1, end) infinite;
+}
+
+@keyframes showFrame1 {
+    0% { opacity: 1; }
+    12.5% { opacity: 1; }
+    12.6% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame2 {
+    12.5% { opacity: 1; }
+    25% { opacity: 1; }
+    25.1% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame3 {
+    25% { opacity: 1; }
+    37.5% { opacity: 1; }
+    37.6% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame4 {
+    37.5% { opacity: 1; }
+    50% { opacity: 1; }
+    50.1% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame5 {
+    50% { opacity: 1; }
+    62.5% { opacity: 1; }
+    62.6% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame6 {
+    62.5% { opacity: 1; }
+    75% { opacity: 1; }
+    75.1% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame7 {
+    75% { opacity: 1; }
+    87.5% { opacity: 1; }
+    87.6% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes showFrame8 {
+    87.5% { opacity: 1; }
+    100% { opacity: 1; }
+}
+
+/* ===== HOW IT WORKS SLIDER DOTS ===== */
+.pillar-how-it-works__dot {
+    width: 10px;
+    height: 10px;
+    min-width: 10px;
+    min-height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.pillar-how-it-works__dot.active {
+    background: #6BA93A;
+    box-shadow: 0 0 10px rgba(107, 169, 58, 0.6);
+}
+
+.pillar-how-it-works__dot:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: scale(1.2);
+}
+
+/* ===== PAIN POINTS SLIDER DOTS ===== */
+.pain-points-dot {
+    width: 10px;
+    height: 10px;
+    min-width: 10px;
+    min-height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.pain-points-dot.active {
+    background: #6BA93A;
+    box-shadow: 0 0 10px rgba(107, 169, 58, 0.6);
+}
+
+.pain-points-dot:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: scale(1.2);
+}
+
+
+

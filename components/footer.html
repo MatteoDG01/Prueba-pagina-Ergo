@@ -1,0 +1,233 @@
+<footer class="footer">
+  <style>
+    .footer {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: 300;
+      padding: 60px 40px !important;
+    }
+    .footer-container {
+      gap: 120px !important;
+    }
+    .footer-column {
+      flex: 1;
+      min-width: 150px;
+    }
+    .footer-column h3 {
+      font-size: 20px !important;
+      margin-bottom: 20px !important;
+      font-weight: 600 !important;
+    }
+    .footer-column p {
+      font-size: 16px !important;
+      margin-bottom: 12px !important;
+      line-height: 1.6 !important;
+    }
+    .footer-column a {
+      font-size: 16px !important;
+    }
+    .footer-column ul {
+      gap: 15px !important;
+    }
+    .footer-column ul li {
+      font-size: 16px !important;
+      margin-bottom: 10px !important;
+    }
+    .ergosistem-content {
+      display: flex;
+      gap: 100px;
+      align-items: center;
+    }
+    .mission-map-wrapper {
+      flex-shrink: 0;
+    }
+    .mission-map-wrapper iframe {
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      display: block;
+    }
+    .ergosistem-info {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+    .ergosistem-info h3 {
+      color: #fff !important;
+      text-align: left !important;
+      font-size: 20px !important;
+      margin: 0 !important;
+      font-weight: 600 !important;
+    }
+    .ergosistem-info p {
+      text-align: left;
+      margin: 0 !important;
+      color: #fff !important;
+    }
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 15px;
+      border-top: 1px solid #444;
+    }
+    .contact-details p {
+      text-decoration: underline;
+      color: #d4af37 !important;
+      font-weight: 500 !important;
+      margin: 0 !important;
+      font-size: 15px !important;
+    }
+    .branding-section {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+    .company-branding {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      min-height: 350px;
+    }
+    .company-branding img {
+      max-width: 150px;
+      height: auto;
+      object-fit: contain;
+    }
+    .branding-divider {
+      width: 2px;
+      height: 80px;
+      background: rgba(212, 175, 55, 0.3);
+    }
+    .distributor-branding {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .distributor-branding-text {
+      font-size: 13px !important;
+      color: #d4af37 !important;
+      font-weight: 500 !important;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin: 0 !important;
+    }
+    .distributor-logos {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .distributor-logos img {
+      max-width: 110px;
+      height: auto;
+      object-fit: contain;
+    }
+    .footer-column-main {
+      flex: 3.5 !important;
+    }
+    .company-branding-shrink {
+      flex-shrink: 0;
+    }
+    .map-iframe {
+      border: 0 !important;
+    }
+    .footer-column-center {
+      text-align: center !important;
+    }
+    .section-heading {
+      color: #fff !important;
+      text-align: center !important;
+    }
+    .social-icons-container {
+      justify-content: center !important;
+    }
+    .distributor-branding-separator {
+      margin-top: 30px !important;
+      border-top: 1px solid rgba(212, 175, 55, 0.2) !important;
+      padding-top: 20px !important;
+    }
+    .distributor-logos-right {
+      justify-content: flex-end !important;
+    }
+    @media (max-width: 900px) {
+      .footer-container {
+        gap: 32px !important;
+        padding: 0 6vw !important;
+        align-items: center;
+      }
+      .ergosistem-content {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+      }
+      .company-branding {
+        min-height: 0;
+      }
+      .company-branding img {
+        max-width: 120px;
+      }
+      .mission-map-wrapper iframe {
+        width: 100%;
+        max-width: 320px;
+        height: 240px;
+      }
+      .ergosistem-info {
+        align-items: center;
+      }
+      .ergosistem-info p {
+        text-align: center;
+      }
+      .contact-details {
+        align-items: center;
+      }
+      .distributor-logos-right {
+        justify-content: center !important;
+      }
+    }
+    @media (max-width: 600px) {
+      .mission-map-wrapper iframe {
+        max-width: 280px;
+        height: 220px;
+      }
+      .company-branding img {
+        max-width: 110px;
+      }
+    }
+  </style>
+  <div class="footer-container">
+    <div class="footer-column footer-column-main">
+      <div class="ergosistem-content">
+        <div class="company-branding company-branding-shrink">
+          <img src="/imagenes/logo-ergo.avif" alt="ERGOSISTEM">
+        </div>
+        <div class="mission-map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3905.2346467839015!2d-76.98883520000001!3d-12.0807938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c6357500f707%3A0xad99ebfbac74ef91!2sHualgayoc%20168%2C%20Lima%2015021!5e0!3m2!1ses!2spe!4v1708123200000" width="350" height="350" class="map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="ergosistem-info">
+          <p>Jr Hualgayoc 168, San Luis, Lima</p>
+          <p>© 2025 Todos los derechos reservados</p>
+          <div class="contact-details">
+            <p>Teléfono fijo: (01) 323 - 5161</p>
+            <p>Teléfono móvil: (51) 938 - 781 - 338</p>
+            <p>Correo: <a href="mailto:ventas@ergosistem.com">ventas@ergosistem.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-column footer-column-center">
+      <h3 class="section-heading">Síguenos</h3>
+      <div class="social-icons social-icons-container">
+        <a href="https://www.linkedin.com/company/ergosistem/" target="_blank"><img src="/icons/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://www.youtube.com/" target="_blank"><img src="/icons/youtube.svg" alt="YouTube"></a>
+        <a href="https://linktr.ee/ergosistem" target="_blank"><img src="/icons/linktree.svg" alt="Linktree"></a>
+      </div>
+      <div class="distributor-branding distributor-branding-separator">
+        <p class="distributor-branding-text">Distribuidor Oficial de</p>
+        <div class="distributor-logos distributor-logos-right">
+          <img src="/components/tawi-logo.avif" alt="TAWI">
+          <img src="/components/piab-logo.avif" alt="PIAB">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

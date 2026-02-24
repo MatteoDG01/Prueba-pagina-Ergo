@@ -1,0 +1,62 @@
+[
+  {
+    "id": "manipulacion-af",
+    "title": "Manipulación a Alta Frecuencia",
+    "description": "Si la eficiencia es tu KPI principal, contamos con soluciones de elevadores High Frequency Lifter diseñados para operaciones intensivas",
+    "image": "../imagenes/manipuladores-ergonomicos/alta-frecuencia.avif",
+    "detailsTitle": "High Frequency Lifter para Máxima Eficiencia",
+    "detailsDescription": "Si la eficiencia es un KPI importante en tu operación, tenemos las soluciones ideales. Nuestros elevadores High Frequency Lifter están diseñados específicamente para ciclos de trabajo continuos y de alta frecuencia, optimizando productividad sin comprometer la seguridad operacional.",
+    "detailsImages": [
+      "../imagenes/manipuladores-ergonomicos/alta-frecuencia.avif",
+      "../imagenes/manipuladores-ergonomicos/elevador-tp.avif"
+    ],
+    "benefits": [
+      {
+        "title": "Ciclos continuos",
+        "text": "Diseñados para operaciones de alta frecuencia sin fatiga del operario"
+      },
+      {
+        "title": "Eficiencia máxima",
+        "text": "Incrementa productividad significativamente en operaciones intensivas"
+      },
+      {
+        "title": "Seguridad operacional",
+        "text": "Protege a tu equipo durante trabajo continuo"
+      },
+      {
+        "title": "ROI optimizado",
+        "text": "Recupera inversión rápidamente con mayor output"
+      }
+    ]
+  },
+  {
+    "id": "manubrio-flexible",
+    "title": "Soluciones para paletizado arriba del hombro",
+    "description": "¿Problemas con la altura? Contamos con manubrios flexibles que permiten manipular cargas por encima del hombro de forma segura y eficiente",
+    "image": "../imagenes/manipuladores-ergonomicos/manipulacion-alta.avif",
+    "detailsImages": [
+      "../imagenes/manipuladores-ergonomicos/manipulacion-alta.avif",
+      "../imagenes/manipuladores-ergonomicos/manubrio-flexible.avif"
+    ],
+    "detailsTitle": "Capacidad de Elevar a Altura Considerable",
+    "detailsDescription": "Nuestro manubrio flexible permite alcanzar y manipular cargas en puntos elevados, adaptándose a diferentes alturas de trabajo de forma segura y cómoda.",
+    "benefits": [
+      {
+        "title": "Prohibición legal",
+        "text": "Trabajar por encima del hombro está prohibido ergonómicamente, especialmente con cargas fuertes"
+      },
+      {
+        "title": "Reducción de lesiones",
+        "text": "Evita lesiones en hombros, brazos y espalda"
+      },
+      {
+        "title": "Máximo control",
+        "text": "Mantén la carga en zona de seguridad durante todo el proceso"
+      },
+      {
+        "title": "Eficiencia garantizada",
+        "text": "Acceso a alturas considerables sin comprometer la salud del trabajador"
+      }
+    ]
+  }
+]

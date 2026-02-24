@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipuladores Ergonómicos para Baldes - ERGOSISTEM</title>
+    <meta name="description" content="Manipuladores para baldes y contenedores de distintos tamaños. Ideal para industria química, alimentaria y de servicios.">
+    <link rel="stylesheet" href="../../../../styles.css">
+    <link rel="stylesheet" href="../productos-manipulables.css">
+    <link rel="stylesheet" href="../hero-productos-expandido.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main class="cluster-content">
+        <div class="back-button-container">
+            <a href="../../manipuladores-ergonomicos.html" class="back-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M5 12l7-7M5 12l7 7"/></svg></a>
+        </div>
+        <section class="blog-hero blog-hero--productos" style="--accent-color: #FF9500;" data-hero-producto="baldes">
+            <div class="blog-hero__wrapper">
+                <div class="blog-hero__content">
+                    <h1 class="blog-hero__title">Manipuladores para Baldes</h1>
+                    <p class="blog-hero__subtitle">Contenedores de Distintos Tamaños</p>
+                    <p class="blog-hero__description">
+                        Soluciones robustas para manipular baldes y contenedores de diversas capacidades. Ideales para industria química, alimentaria y de servicios generales.
+                    </p>
+                    
+                    <div class="hero-productos-selector">
+                        <div class="hero-productos-selector__label">Vistas del Producto</div>
+                        <div class="hero-productos-selector__carousel-wrapper">
+                            <button class="hero-productos-selector__button" data-carousel-prev aria-label="Imagen anterior">‹</button>
+                            <div class="hero-productos-selector__grid" data-hero-preview-grid></div>
+                            <button class="hero-productos-selector__button" data-carousel-next aria-label="Imagen siguiente">›</button>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-hero__cta"><a href="#contacto" class="cta-button">Contáctame con un experto</a></div>
+                </div>
+                
+                <div class="hero-productos-imagen">
+                    <img src="" alt="Manipulador de baldes" data-hero-main-img loading="lazy">
+                </div>
+            </div>
+        </section>
+        <section class="cluster-videos">
+            <div class="cluster-videos-grid">
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/G-0CSXvZ97E" title="Video 1" frameborder="0" allowfullscreen></iframe>
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/-Gz9oR5sL5I" title="Video 2" frameborder="0" allowfullscreen></iframe>
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/zQSGZFgYRoQ" title="Video 3" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+        <section class="cluster-caracteristicas" id="caracteristicas-container" data-producto="baldes">
+            <div class="cluster-container">
+                <h2>Características Principales</h2>
+                <div class="caracteristicas-grid"></div>
+            </div>
+        </section>
+    </main>
+    <!-- Otros productos dinámicos -->
+    <section class="related-solutions">
+        <div class="solutions-container">
+            <div id="otros-productos-manipulables"></div>
+        </div>
+    </section>
+    <div id="contacto"></div>
+    <div id="footer"></div>
+    <script src="../../../../js/global.js"></script>
+    <script src="../../otros-productos.js"></script>
+    <script src="../scripts-caracteristicas.js"></script>
+    <script src="../hero-productos-imagenes.js"></script>
+    <script src="../../videos-cluster.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            cargarClusterVideos('baldes');
+            cargarOtrosProductos('baldes');
+        });
+    </script>
+</body>
+</html>

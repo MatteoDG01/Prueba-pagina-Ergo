@@ -1,0 +1,27 @@
+/* Imágenes de cards de características */
+.caracteristica-card img {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 24px auto;
+  display: block;
+  object-fit: contain;
+}
+/* Imágenes de cards de características */
+.caracteristica-card img {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 24px auto;
+  display: block;
+  object-fit: contain;
+}
+/* ═══════════════════════════════════════════════════════════════
+   ESTILOS ESPECÍFICOS - CAJAS
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Sobrescrituras específicas para el producto Cajas si es necesario */
+
+:root {
+  --accent-color: #007AFF;
+}
+
+/* Personalización opcional aquí */

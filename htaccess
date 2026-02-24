@@ -1,0 +1,93 @@
+# 🔒 Proteger archivos sensibles
+<FilesMatch "^(\.env|\.git|wp-config\.php|xmlrpc\.php|wp-login\.php)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
+
+# 🚫 Evitar listado de directorios
+Options -Indexes
+
+# Habilitar compresión GZIP
+<IfModule mod_deflate.c>
+  # Compresión para HTML, CSS, JS, fuentes y XML
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/atom_xml
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE application/ld+json
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE image/svg+xml
+
+  # Excluir navegadores antiguos
+  BrowserMatch ^Mozilla/4 gzip-only-text/html
+  BrowserMatch ^Mozilla/4\.0[678] no-gzip
+  BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+
+  # Cabeceras para proxies
+  Header append Vary User-Agent
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Imágenes: cache por 1 año
+  ExpiresByType image/avif "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+
+  # CSS y JS: cache por 1 mes
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+
+  # Fuentes: cache por 1 año
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+</IfModule>
+
+RewriteEngine On
+
+# ═══════════════════════════════════════════════════════════════════════════
+# �️ ELIMINACIÓN DE PÁGINAS ANTIGUAS
+# Código 410 Gone para desindexación permanente
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Responde con 410 Gone a páginas de mantenimiento antiguas
+# Le indica a Google (+buscadores) que la página fue permanentemente eliminada
+# Esto acelera su eliminación del índice (vs 404 que es "no encontrada")
+RewriteRule ^(mantenimiento|maintenance|en-construccion|under-construction|working)\.html$ - [G,L]
+
+# ═══════════════════════════════════════════════════════════════════════════
+# �🔐 CONSOLIDACIÓN DE DOMINIO A VERSIÓN CANÓNICA
+# Redirecciones 301 permanentes para https://www.ergosistem.com
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Paso 1: Forzar HTTPS en todas las solicitudes HTTP
+# Captura: http://ergosistem.com/* → https://ergosistem.com/*
+#          http://www.ergosistem.com/* → https://www.ergosistem.com/*
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Paso 2: Forzar www en todas las solicitudes HTTPS sin www
+# Captura: https://ergosistem.com/* → https://www.ergosistem.com/*
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^(.*)$ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ═══════════════════════════════════════════════════════════════════════════
+
+RewriteRule ^catalogo/?$ catalogo/catalogo.html [L]
+

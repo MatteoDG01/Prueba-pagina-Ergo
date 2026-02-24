@@ -1,0 +1,310 @@
+/* ═══════════════════════════════════════════════════════════════
+   ESTILOS ESPECÍFICOS - PALETIZADO
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  --color-accent-custom: #2563eb;
+  --color-accent-custom-light: #3b82f6;
+}
+
+/* Personalización de colores para esta aplicación */
+.aplicaciones-hero__title {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent-custom) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.aplicaciones-section__title {
+  border-bottom: 2px solid var(--color-accent-custom);
+  padding-bottom: 12px;
+}
+
+.aplicaciones-section__subtitle {
+  border-left-color: var(--color-accent-custom);
+}
+
+.beneficio-item {
+  border-left-color: var(--color-accent-custom);
+  transition: all 0.3s ease;
+}
+
+.beneficio-item:hover {
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.15);
+  transform: translateY(-4px);
+}
+
+.beneficios-lista li:before {
+  color: var(--color-accent-custom);
+}
+
+.aplicaciones-cta {
+  background: linear-gradient(135deg, var(--color-accent-custom) 0%, var(--color-accent-custom-light) 100%);
+}
+
+.aplicaciones-cta__button {
+  background: white;
+  color: var(--color-accent-custom);
+}
+
+.aplicaciones-cta__button:hover {
+  background: #f0f9ff;
+  border: 2px solid var(--color-accent-custom);
+}
+
+.resultados-tabla th {
+  background: var(--color-accent-custom);
+}
+
+.resultados-tabla tr:hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   PREGUNTAS FRECUENTES - ACORDEONES
+   ─────────────────────────────────────────────────────────────── */
+
+.qa-item__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: var(--color-white);
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  cursor: pointer;
+  margin-bottom: var(--spacing-md);
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.qa-item__question:hover {
+  border-color: var(--color-accent-custom);
+  background: rgba(37, 99, 235, 0.02);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);
+}
+
+.qa-item__question::after {
+  content: "▼";
+  margin-left: 16px;
+  transition: transform 0.3s ease;
+  color: var(--color-accent-custom);
+  font-size: 0.8rem;
+}
+
+.qa-item__question.open::after {
+  transform: rotate(180deg);
+}
+
+.qa-item__question.open {
+  border-color: var(--color-accent-custom);
+  background: rgba(37, 99, 235, 0.05);
+}
+
+.qa-item__answer {
+  display: none;
+  padding: 0 20px 20px 20px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+  animation: slideDown 0.3s ease-out;
+}
+
+.qa-item__answer[style*="display: block"] {
+  display: block;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   GRID DE INDUSTRIAS / SECTORES
+   ─────────────────────────────────────────────────────────────── */
+
+.industrias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.industria-card {
+  display: block;
+  background: var(--color-primary);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  padding: 0;
+  text-decoration: none;
+  color: var(--color-white);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 28, 46, 0.2);
+  overflow: hidden;
+}
+
+.industria-card:hover {
+  border-color: var(--color-accent-custom);
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);
+  transform: translateY(-6px);
+}
+
+.industria-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: var(--color-primary);
+  border: none;
+  padding: var(--spacing-lg);
+  text-decoration: none;
+  color: var(--color-white);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.industria-card__header:hover {
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.industria-card__header h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.industria-card__header:hover h3 {
+  color: var(--color-accent-custom);
+}
+
+.industria-card__header::after {
+  content: "▼";
+  margin-left: 16px;
+  transition: transform 0.3s ease;
+  color: var(--color-accent-custom);
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.industria-card__header.open::after {
+  transform: rotate(180deg);
+}
+
+.industria-card__content {
+  display: none;
+  padding: 0 var(--spacing-lg) var(--spacing-lg) var(--spacing-lg);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  animation: slideDown 0.3s ease-out;
+}
+
+.industria-card__link {
+  display: none;
+  margin-top: var(--spacing-md);
+  padding: 10px 16px;
+  background: var(--color-accent-custom);
+  color: var(--color-white);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.industria-card__link:hover {
+  background: rgba(37, 99, 235, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .industrias-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .industria-card {
+    padding: 0;
+  }
+
+  .industria-card:hover {
+    transform: translateY(-3px);
+  }
+
+  .industria-card__header {
+    padding: var(--spacing-md);
+  }
+
+  .industria-card__content {
+    padding: 0 var(--spacing-md) var(--spacing-md) var(--spacing-md);
+  }
+}
+
+/* Animación de entrada */
+.industria-card {
+  animation: slideInUp 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.industria-card:nth-child(1) { animation-delay: 0s; }
+.industria-card:nth-child(2) { animation-delay: 0.1s; }
+.industria-card:nth-child(3) { animation-delay: 0.2s; }
+.industria-card:nth-child(4) { animation-delay: 0.3s; }
+.industria-card:nth-child(5) { animation-delay: 0.4s; }
+.industria-card:nth-child(6) { animation-delay: 0.5s; }
+
+.resultados-tabla tr:hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.aplicaciones-hero {
+  animation: slideInUp 0.6s ease-out;
+}
+
+.aplicaciones-section {
+  animation: slideInUp 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.aplicaciones-section:nth-child(3) { animation-delay: 0.2s; }
+.aplicaciones-section:nth-child(4) { animation-delay: 0.4s; }
+.aplicaciones-section:nth-child(5) { animation-delay: 0.6s; }
+.aplicaciones-section:nth-child(6) { animation-delay: 0.8s; }
+.aplicaciones-section:nth-child(7) { animation-delay: 1s; }
+
+/* Responsive específica si es necesaria */
+@media (max-width: 768px) {
+  .aplicaciones-hero__title {
+    font-size: 1.6rem;
+  }
+
+  .beneficio-item:hover {
+    transform: translateY(-2px);
+  }
+}

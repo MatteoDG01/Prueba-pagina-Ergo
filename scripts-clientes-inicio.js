@@ -1,0 +1,2 @@
+// scripts-clientes-inicio.js
+document.addEventListener("DOMContentLoaded",function(){const e=document.querySelector("#clientes"),t=document.querySelectorAll("#clientes .cliente");if(e){const n=new IntersectionObserver(e=>{e.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible"),t.forEach((e,n)=>{setTimeout(()=>{e.classList.add("visible")},100*n)})}})},{threshold:.1});n.observe(e);}});

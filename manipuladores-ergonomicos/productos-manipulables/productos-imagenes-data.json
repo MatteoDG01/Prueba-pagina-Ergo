@@ -1,0 +1,50 @@
+{
+  "baldes": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-1.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-1-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-1.avif", "alt": "Manipulador de baldes vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-2-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-2.avif", "alt": "Sistema de transferencia de baldes" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-baldes-3.avif", "alt": "Baldes en línea de producción" }
+    ]
+  },
+  "planchas": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-1.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-1-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-1.avif", "alt": "Manipulador de planchas vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-2-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-2.avif", "alt": "Planchas en estación de trabajo" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-planchas-3.avif", "alt": "Sistema de apilamiento de planchas" }
+    ]
+  },
+  "kegs": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-1.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-1-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-1.avif", "alt": "Manipulador de kegs vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-2-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-2.avif", "alt": "Kegs en estación de transferencia" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-kegs-3.avif", "alt": "Sistema de rotación de kegs" }
+    ]
+  },
+  "equipaje": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-1.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-1-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-1.avif", "alt": "Manipulador de equipaje vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-2-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-2.avif", "alt": "Equipaje en sistema de carga" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-equipaje-3.avif", "alt": "Transferencia de maletas" }
+    ]
+  },
+  "cajas": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-1.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-1-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-1.avif", "alt": "Manipulador de cajas vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-2-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-2.avif", "alt": "Cajas en línea de paletizado" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-cajas-3.avif", "alt": "Sistema de apilamiento automático" }
+    ]
+  },
+  "sacos": {
+    "principal": "/imagenes/manipuladores-ergonomicos/manipulacion-sacos-3.avif",
+    "previews": [
+      { "thumb": "/imagenes/manipuladores-ergonomicos/producto-sacos-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/producto-sacos.avif", "alt": "Manipulador de sacos vista principal" },
+      { "thumb": "/imagenes/manipuladores-ergonomicos/hero-alimentacion-polvos-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/hero-alimentacion-polvos.avif", "alt": "Sacos en estación de alimentación" },
+        { "thumb": "/imagenes/manipuladores-ergonomicos/manipulacion-sacos-3-thumb.avif", "full": "/imagenes/manipuladores-ergonomicos/manipulacion-sacos-3-thumb.avif", "alt": "Sistema de transferencia de sacos" }
+    ]
+  }
+}

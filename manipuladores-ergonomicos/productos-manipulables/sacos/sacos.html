@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipuladores Ergonómicos para Sacos - ERGOSISTEM</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Manipuladores ergonómicos especializados para manipulación segura de sacos. Desde sacos pequeños hasta sacos de gran volumen, sin daños al contenido.">
+    <link rel="canonical" href="https://www.ergosistem.com/manipuladores-ergonomicos/productos-manipulables/sacos/sacos.html">
+    
+    <!-- CRITICAL CSS - Bloquea render minimalmente -->
+    <link rel="stylesheet" href="../../../../styles.css">
+    <link rel="stylesheet" href="../hero-productos-expandido.css">
+    <link rel="stylesheet" href="sacos.css">
+    
+    <!-- Fallback para navegadores sin soporte de media queries dinámicas -->
+    <noscript>
+        <link rel="stylesheet" href="../../../../styles.css">
+    </noscript>
+</head>
+<body>
+    <!-- Header cargado dinámicamente -->
+    <div id="header"></div>
+
+    <!-- Contenido principal -->
+    <main class="cluster-content">
+        <!-- BOTÓN DE RETROCESO -->
+        <div class="back-button-container">
+            <a href="../../manipuladores-ergonomicos.html" class="back-button" aria-label="Volver a Manipuladores" title="Volver a Manipuladores">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M5 12l7-7M5 12l7 7"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- HERO SECTION -->
+        <section class="blog-hero blog-hero--productos" data-hero-producto="sacos">
+            <div class="blog-hero__wrapper">
+                <div class="blog-hero__content">
+                    <h1 class="blog-hero__title">Manipuladores para Sacos</h1>
+                    <p class="blog-hero__subtitle">Manipulación Segura y Eficiente de Sacos</p>
+                    <p class="blog-hero__description">
+                        Levantar y transportar sacos de forma repetitiva es una de las principales causas de lesión lumbar en planta. Los elevadores TAWI eliminan ese riesgo: cualquier operario puede manipular sacos de hasta 270 kg sin esfuerzo físico, manteniendo el mismo ritmo durante todo el turno.
+                    </p>
+                    
+                    <div class="hero-productos-selector">
+                        <div class="hero-productos-selector__label">Vistas del Producto</div>
+                        <div class="hero-productos-selector__carousel-wrapper">
+                            <button class="hero-productos-selector__button" data-carousel-prev aria-label="Imagen anterior">‹</button>
+                            <div class="hero-productos-selector__grid" data-hero-preview-grid></div>
+                            <button class="hero-productos-selector__button" data-carousel-next aria-label="Imagen siguiente">›</button>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-hero__cta">
+                        <a href="#contacto" class="cta-button">Contáctame con un experto</a>
+                    </div>
+                </div>
+                
+                <div class="hero-productos-imagen">
+                    <img src="" alt="Manipulador de sacos" data-hero-main-img loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEOS DINÁMICOS -->
+        <section id="cluster-videos">
+          <div id="cluster-videos"></div>
+        </section>
+
+        <!-- CARACTERÍSTICAS PRINCIPALES -->
+        <section class="cluster-caracteristicas" id="caracteristicas-container" data-producto="sacos">
+            <div class="cluster-container">
+                <h2>Características Principales</h2>
+                <div class="caracteristicas-grid"></div>
+            </div>
+        </section>
+
+        <!-- VENTAJAS PARA INDUSTRIAS -->
+        <section class="cluster-ventajas">
+            <div class="cluster-container">
+                <h2>Ventajas por Industria</h2>
+                
+                <div class="ventajas-grid">
+                    <div class="ventaja-item">
+                        <h3>Alimentos</h3>
+                        <p>Manipulación higiénica de sacos de harina, azúcar y especias sin contaminación cruzada.</p>
+                    </div>
+                    <div class="ventaja-item">
+                        <h3>Química</h3>
+                        <p>Sujeción segura de sacos químicos brutos y peligrosos con sistemas a prueba de derrames.</p>
+                    </div>
+                    <div class="ventaja-item">
+                        <h3>Construcción</h3>
+                        <p>Manipulación de sacos de cemento, cal y otros materiales pesados sin esfuerzo físico y sin lesiones.</p>
+                    </div>
+                    <div class="ventaja-item">
+                        <h3>Farmacéutica</h3>
+                        <p>Equipos en acero inoxidable adaptados para cleanrooms y entornos con estrictos requisitos de higiene y control de contaminación.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RELACIONADOS DINÁMICOS -->
+        <section class="related-solutions">
+            <div class="solutions-container">
+                <div id="otros-productos-manipulables"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contacto cargado dinámicamente -->
+    <div id="contacto"></div>
+
+    <!-- Footer cargado dinámicamente -->
+    <div id="footer"></div>
+
+    <!-- Scripts -->
+                <script src="../../../../js/global.js"></script>
+                <script src="sacos.js"></script>
+                <script src="../scripts-caracteristicas.js"></script>
+                <script src="../hero-productos-imagenes.js"></script>
+                <script src="../../otros-productos.js"></script>
+                <script src="../../videos-cluster.js"></script>
+                <script>
+                    document.addEventListener('DOMContentLoaded', function() {
+                        cargarClusterVideos('sacos');
+                        cargarOtrosProductos('sacos');
+                    });
+                </script>
+        </body>
+</html>

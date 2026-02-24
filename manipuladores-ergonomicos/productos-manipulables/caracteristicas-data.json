@@ -1,0 +1,146 @@
+{
+  "baldes": {
+    "caracteristicas": [
+      {
+        "icon": "caracteristicas-baldes-1.avif",
+        "title": "Capacidad Variable",
+        "description": "Maneja baldes de 10 a 50 litros sin reconfiguración."
+      },
+      {
+        "icon": "caracteristicas-baldes-2.avif",
+        "title": "Levanta Baldes Sin Esfuerzo",
+        "description": "Tecnología ergonómica que reduce la carga física y mejora la seguridad del equipo"
+      },
+      {
+        "icon": "velocidad.avif",
+        "title": "Ciclos Operativos Rápidos",
+        "description": "Aumenta productividad en centros de distribución y almacenes."
+      },
+      {
+        "icon": "proteccion.avif",
+        "title": "Manipulación Segura",
+        "description": "Levantamiento ergonómico sin riesgo de resbalones o caídas."
+      }
+    ]
+  },
+  "planchas": {
+    "caracteristicas": [
+      {
+        "icon": "caracteristicas-planchas-1.avif",
+        "title": "Cero Arañazos",
+        "description": "Sistemas de succión con protección superficial para láminas delicadas."
+      },
+      {
+        "icon": "caracteristicas-planchas-2.avif",
+        "title": "Control Total",
+        "description": "Manejo preciso sin cambios de velocidad o sacudidas."
+      },
+      {
+        "icon": "caracteristicas-planchas-3.avif",
+        "title": "Carga Uniforme",
+        "description": "Distribución equilibrada en toda la superficie de la lámina."
+      },
+      {
+        "icon": "proteccion.avif",
+        "title": "Manipulación Segura",
+        "description": "Previene lesiones por cortes o caídas de material."
+      }
+    ]
+  },
+  "kegs": {
+    "caracteristicas": [
+      {
+        "icon": "caracteristicas-kegs-1.avif",
+        "title": "Agarre Cilíndrico Seguro",
+        "description": "Sistema especializado para sujeción de barriles sin deslizamiento."
+      },
+      {
+        "icon": "caracteristicas-kegs-2.avif",
+        "title": "Presión Controlada",
+        "description": "Evita daños al barril y mantiene integridad del contenido."
+      },
+      {
+        "icon": "caracteristicas-kegs-3.avif",
+        "title": "Rotación Facilitada",
+        "description": "Giro suave durante manipulación para acceso facilitado."
+      },
+      {
+        "icon": "proteccion.avif",
+        "title": "Cumplimiento Certificado",
+        "description": "Conforme a regulaciones de seguridad alimentaria e industrial."
+      }
+    ]
+  },
+  "equipaje": {
+    "caracteristicas": [
+      {
+        "icon": "caracteristicas-equipaje-1.avif",
+        "title": "Versatilidad de Formas",
+        "description": "Compatible con maletas de distintos tamaños y formas irregulares."
+      },
+      {
+        "icon": "proteccion.avif",
+        "title": "Protección de Contenido",
+        "description": "Manipulación suave que protege bienes valiosos del cliente."
+      },
+      {
+        "icon": "velocidad.avif",
+        "title": "Velocidad Operativa",
+        "description": "Ciclos rápidos para cumplir con tiempos de vuelo y embarque."
+      },
+      {
+        "icon": "ergonomia.avif",
+        "title": "Reducción de Lesiones",
+        "description": "Elimina esfuerzo físico de personal en rampa y carga."
+      }
+    ]
+  },
+  "cajas": {
+    "caracteristicas": [
+      {
+        "icon": "precision.avif",
+        "title": "Precisión de Posicionamiento",
+        "description": "Colocación exacta de cajas en palés, asegurando alineación perfecta y estabilidad."
+      },
+      {
+        "icon": "adaptabilidad.avif",
+        "title": "Adaptabilidad de Formas",
+        "description": "Compatible con cajas de distintos tamaños y materiales sin daño al producto."
+      },
+      {
+        "icon": "velocidad.avif",
+        "title": "Velocidad Operativa",
+        "description": "Ciclos rápidos que optimizan la productividad de líneas de embalaje."
+      },
+      {
+        "icon": "proteccion.avif",
+        "title": "Cero Defectos",
+        "description": "Manipulación sin impactos que evita merma de productos."
+      }
+    ]
+  },
+  "sacos": {
+    "caracteristicas": [
+      {
+        "icon": "contenedor.avif",
+        "title": "Versatilidad de Tamaños",
+        "description": "TAWI ofrece ventosas y herramientas diseñadas específicamente para el agarre seguro de sacos de diferentes materiales, tamaños y contenidos."
+      },
+      {
+        "icon": "seguridad.avif",
+        "title": "Elevación sin Esfuerzo",
+        "description": "Una sola persona puede levantar, transportar y posicionar sacos pesados sin esfuerzo. Se elimina la necesidad de trabajo en pareja y se reduce la fatiga acumulada durante el turno."
+      },
+      {
+        "icon": "velocidad.avif",
+        "title": "Eficiencia Operativa",
+        "description": "Reduce tiempos de manipulación y elimina esfuerzo físico para los operarios, aumentando productividad."
+      },
+      {
+        "icon": "ergonomia.avif",
+        "title": "Seguridad Ergonómica",
+        "description": "Previene lesiones ocupacionales relacionadas con manipulación manual de cargas pesadas."
+      }
+    ]
+  }
+}
